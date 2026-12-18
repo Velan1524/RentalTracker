@@ -14,7 +14,7 @@ struct RentalTrackerTests {
 
     @Test func firebaseConfigurationAndURLSchemeMatchProject() throws {
         FirebaseAuthService.configureIfNeeded()
-        #expect(Bundle.main.bundleIdentifier == "com.company.leaseTracker")
+        #expect(Bundle.main.bundleIdentifier == "com.velan.leaseTracker")
 
         let app = try #require(FirebaseApp.app())
         #expect(app.options.projectID == "lease-tracker-4529b")
